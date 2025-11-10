@@ -1,9 +1,9 @@
 section{
     margin-bottom: 50px;
 }
-p span{
+p span{ /*FONT SIZE*/
     color: rgb(var(--primary-color));
-    font-size: 2.4rem;
+    /* font-size: 2.4rem; */
 }
 .hero-section{
     display: flex;
@@ -73,9 +73,9 @@ p span{
 .my-name{
     letter-spacing: -8px;
 }
-.btn-work-together{
+.btn-work-together{ /*FONTSIZE*/
     padding:20px 35px;
-    font-size: 2.8rem;
+    /* font-size: 2.8rem; */
     font-family: inherit;
     background-color: transparent;
     color: rgb(var(--text-color));
@@ -87,56 +87,6 @@ p span{
     transition: all 0.5s;
     background-color: rgb(var(--accent-color));
     color: rgb(var(--background-color));
-}
-/* Work process section*/
-.work-process{
-    padding: 0 20px;
-    max-width: 100%;
-    overflow: hidden;
-}
-.btn-indicator{
-    font-size: 15px;
-    font-weight: bold;
-    border-radius: 100%;
-    border: 3px solid rgb(var(--primary-color));
-    padding: 5px 10px;
-    display: inline-flex;
-    align-items: center;
-    justify-content: center;
-    transition: transform 0.3 ease;
-}
-.collapsible {
-    display: flex;
-    width: 100%;
-    margin: 50px 0 0 0;
-    padding:40px 35px;
-    font-size: 2.8rem;
-    font-family: inherit;
-    background-color: transparent;
-    color: rgb(var(--text-color));
-    border: 1px solid rgb(var(--accent-color));
-    border-radius: 10px;
-    align-items: center;
-    justify-content: space-between;
-    /* transition: border-radius 0.2s ease-out; */
-}
-.collapsible.active {
-    border-bottom-left-radius: 0px;
-    border-bottom-right-radius: 0px;
-    border-bottom: none;
-}
-.content {
-    max-height: 0;
-    padding: 0 20px; 
-    overflow: hidden;
-    border: 1px solid transparent;
-    border-top: none;
-    border-bottom-left-radius: 10px;
-    border-bottom-right-radius: 10px;
-    transition: max-height 0.2s ease-out, padding 0.2s ease-out, border-color 0.2s ease-out;
-}
-.content p{
-    font-size: 1.5rem;
 }
 
 .content.open {
@@ -158,7 +108,7 @@ p span{
 
 /* media siez*/
 
-@media screen and (max-width: 800px) {
+/* @media screen and (max-width: 800px) {
     .img-self{
         position: absolute;
         top: 10%;
@@ -197,4 +147,4 @@ p span{
         margin-bottom: 48px;
         margin-right: 0px;
     }
-}
+} */
