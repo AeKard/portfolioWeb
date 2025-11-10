@@ -15,11 +15,11 @@
     font-weight:400;
     font-size: 9.6rem;
 }
-button{
+button{ /*font size*/
     background-color: rgb(var(--accent-color));
     font-family: inherit;
     font-weight: bold;
-    font-size: 2.5rem;
+    /* font-size: 2.5rem; */
     width: 100%;
     height: 75px;
     border: none;
@@ -39,33 +39,34 @@ button{
   position: absolute;
   left: 20px;
   height: 35px;
-  pointer-events: none; /* So clicking doesn't click the icon */
+  pointer-events: none;
 }
 
-.input-group input, textarea{
+.input-group input, textarea{ /*Font Size*/
     font-family: inherit;
     background-color: transparent;
     width: 100%;
     height: 75px;
-    padding: 10px 10px 10px 75px; /* space for icon */
-    font-size: 1.5rem;
+    padding: 10px 10px 10px 75px; 
+    /* font-size: 1.5rem; */
     border: 1px solid rgb(var(--accent-color));
     border-radius: 6px;
     box-sizing: border-box;
     color: rgb( var(--text-color));
 }
-.input-group textarea{
+.input-group textarea{ /*Font Size*/
     font-family: inherit;
     background-color: transparent;
     width: 100%;
     height: 330px;
-    padding: 20px 10px 10px 20px; /* space for icon */
-    font-size: 1.5rem;
+    padding: 20px 10px 10px 20px; 
+    /* font-size: 1.5rem; */
     border: 1px solid rgb(var(--accent-color));
     border-radius: 6px;
     box-sizing: border-box;
     color: rgb( var(--text-color));
 }
+
 
 @media screen and (max-width: 720px) {
     .illustrator{

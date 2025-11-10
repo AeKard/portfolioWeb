@@ -1,0 +1,52 @@
+.collaps{
+    border: 1px solid rgb(var(--accent-color));
+    display: block;
+    border-radius: 1rem;
+    margin: 0 1rem 2.5rem 1rem;
+}
+.collaps label{
+    display: flex;
+    min-height: 8rem;
+    padding: 20px;
+    margin: 0 3rem;
+    justify-content: space-between;
+    align-items: center;
+}
+.collaps label .btn-indicator{
+    border: 2px solid rgb(var(--secondary-color));
+    padding: 8px 12px;
+    border-radius: 100%;
+    font-size: large;
+}
+.collaps [type="checkbox"]{
+    display: none;
+}
+.collaps [type="checkbox"]:checked{
+    content: 'test';
+}
+
+.collaps .content{
+    max-height: 0;
+    overflow: hidden;
+    transition: all 0.8s ease-in-out;
+    border-top: 1px solid transparent;
+}
+.collaps [type="checkbox"]:checked ~ .content{
+    border-top-color: rgb(var(--accent-color));
+    padding: 20px 0 18rem 30px;
+}
+.collaps .btn-indicator::before {
+  content: "+";
+}
+.collaps [type="checkbox"]:checked ~ label .btn-indicator::before{
+    content: "-";
+    padding: 1px 1.5px;
+}
+
+.collaps .content h5{
+    margin-bottom: 2.5rem;
+}
+.collaps .content ul li{
+    margin: 1rem 2rem;
+    list-style: none;
+}

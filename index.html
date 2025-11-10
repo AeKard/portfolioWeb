@@ -5,6 +5,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <link rel="stylesheet" href="./style/global.css">
     <link rel="stylesheet" href="./style/scatteredBox.css">
+    <link rel="stylesheet" href="./style/collapsible.css">
     <link rel="stylesheet" href="./style/index.css">
     <link rel="icon" type="image/png" href="./svg/smallLogo.svg">
     <title>Jr Developer | Eakard</title>
@@ -85,46 +86,90 @@
         <section id="work-process">
             <div class="container hidden-section">
                 <h1 class="container-title">Work Process</h1>
-                <div class="work-process">
-                    <button type="button" class="collapsible">
-                        Consultation
-                        <div class="btn-indicator">+</div>
-                    </button>
-                    <div class="content">
-                        <p>
-                            Lorem ipsum dolor sit amet consectetur adipisicing elit. Iure quis quas est et dolorum ratione alias culpa! Sapiente, vero quasi. Nisi illum officia molestiae sed obcaecati tempora, reprehenderit fugit ut.
-                            Lorem ipsum dolor sit amet consectetur adipisicing elit. Iure quis quas est et dolorum ratione alias culpa! Sapiente, vero quasi. Nisi illum officia molestiae sed obcaecati tempora, reprehenderit fugit ut.
-                            Lorem ipsum dolor sit amet consectetur adipisicing elit. Iure quis quas est et dolorum ratione alias culpa! Sapiente, vero quasi. Nisi illum officia molestiae sed obcaecati tempora, reprehenderit fugit ut.
-                            Lorem ipsum dolor sit amet consectetur adipisicing elit. Iure quis quas est et dolorum ratione alias culpa! Sapiente, vero quasi. Nisi illum officia molestiae sed obcaecati tempora, reprehenderit fugit ut.
-                        </p>
+                <div>
+                    <div class="collaps">
+                        <input type="checkbox" name="" id="collapse">
+                        <label for="collapse">
+                            <h4>Consultation</h4>
+                            <div class="btn-indicator"></div>
+                        </label>
+                        <div class="content">
+                            <h5>&gt; Understanding the vision of the client</h5>
+                            <ul>
+                                <li><p>Discussion of the project vision and goals</p></li>
+                                <li><p>Reference of inpiration website</p></li>
+                                <li><p>Confirming the feasibility of the project</p></li>
+                                <li><p>Outline of the project Timeline</p></li>
+                            </ul>
+                        </div>
                     </div>
-                    <button type="button" class="collapsible">
-                        Design and strategy
-                        <div class="btn-indicator">+</div>
-                    </button>
-                    <div class="content">
-                        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Iure quis quas est et dolorum ratione alias culpa! Sapiente, vero quasi. Nisi illum officia molestiae sed obcaecati tempora, reprehenderit fugit ut.</p>
+
+                    <div class="collaps">
+                        <input type="checkbox" name="" id="collapse2">
+                        <label for="collapse2">
+                            <h4>Design and strategy</h4>
+                            <div class="btn-indicator"></div>
+                        </label>
+                        <div class="content">
+                            <h5>&gt; Creating the design of the client</h5>
+                            <ul>
+                                <li><p>Drafing of UI/UX wireframe.</p></li>
+                                <li><p>Selecting color pallettes, typography amd layout structure.</p></li>
+                                <li><p>Discussing user experience goals.</p></li>
+                                <li><p>Planning the site structure and content strategy.</p></li>
+                            </ul>
+                        </div>
                     </div>
-                    <button type="button" class="collapsible">
-                        Communication Plan
-                        <div class="btn-indicator">+</div>
-                    </button>
-                    <div class="content">
-                        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Iure quis quas est et dolorum ratione alias culpa! Sapiente, vero quasi. Nisi illum officia molestiae sed obcaecati tempora, reprehenderit fugit ut.</p>
+
+                    <div class="collaps">
+                        <input type="checkbox" name="" id="collapse3">
+                        <label for="collapse3">
+                            <h4>Communication Plan</h4>
+                            <div class="btn-indicator"></div>
+                        </label>
+                        <div class="content">
+                            <h5>&gt; Establishing smmoth and effective communication with client</h5>
+                            <ul>
+                                <li><p>Preferred communication channel</p></li>
+                                <li><p>Agreed update frequency</p></li>
+                                <li><p>Defining feedback and revision timelines</p></li>
+                                <li><p>Ensuring transparency about progress and deadlines</p></li>
+                            </ul>
+                        </div>
                     </div>
-                    <button type="button" class="collapsible">
-                        Implementation
-                        <div class="btn-indicator">+</div>
-                    </button>
-                    <div class="content">
-                        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Iure quis quas est et dolorum ratione alias culpa! Sapiente, vero quasi. Nisi illum officia molestiae sed obcaecati tempora, reprehenderit fugit ut.</p>
+
+                    <div class="collaps">
+                        <input type="checkbox" name="" id="collapse4">
+                        <label for="collapse4">
+                            <h4>Implementation</h4>
+                            <div class="btn-indicator"></div>
+                        </label>
+                        <div class="content">
+                             <h5>&gt; Bringing the design and strategy to life</h5>
+                            <ul>
+                                <li><p>Setting up the project environment and version control</p></li>
+                                <li><p>Implementation of fronend design</p></li>
+                                <li><p>Connecting backend services</p></li>
+                                <li><p>Regular check-ins with the clint for progress validation</p></li>
+                            </ul>
+                        </div>
                     </div>
-                    <button type="button" class="collapsible">
-                        Optimize and Final Revision
-                        <div class="btn-indicator">+</div>
-                    </button>
-                    <div class="content">
-                        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Iure quis quas est et dolorum ratione alias culpa! Sapiente, vero quasi. Nisi illum officia molestiae sed obcaecati tempora, reprehenderit fugit ut.</p>
+
+                    <div class="collaps">
+                        <input type="checkbox" name="" id="collapse5">
+                        <label for="collapse5">
+                            <h4>Optimize and Final Revision</h4>
+                            <div class="btn-indicator"></div>
+                        </label>
+                        <div class="content">
+                            <h5>&gt; Finalizing the project for delivery</h5>
+                            <ul>
+                                <li><p>Perfomance testing.</p></li>
+                                <li><p>Fixing bugs and inconsistencies.</p></li>
+                                <li><p>Final review and revisions based on client feedback.</p></li>
+                                <li><p>Deploment and post-lauch support.</p></li>
+                            </ul>
+                        </div>
                     </div>
                 </div>
             </div>
@@ -147,6 +192,5 @@
         </footer>
     </main>
 </body>
-<script src="./script/collapsible.js"></script>
 <script src="./script/animation.js"></script>
 </html>

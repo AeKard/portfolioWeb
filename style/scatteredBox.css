@@ -56,7 +56,7 @@
 }
 
 @media screen and (max-width: 720px) {
-    .scattered-box4, .scattered-box5{
+    .scattered-box4, .scattered-box5, .scattered-box3{
         display: none;
     }
     .scattered-box3{
